@@ -197,17 +197,23 @@ const Footer = () => {
 
           {/* Accreditation and payments */}
           <div className="flex flex-col items-center justify-between gap-6 border-t border-white/10 pt-8 md:flex-row">
-            <div className="flex flex-wrap items-center justify-center gap-6 md:gap-8">
-              {BRANDS.map((brand) => (
-                <Image
-                  key={brand.alt}
-                  src={brand.src}
-                  alt={brand.alt}
-                  width={80}
-                  height={48}
-                  className="h-9 w-auto object-contain opacity-70 invert"
-                />
-              ))}
+            <div className="flex flex-col items-center gap-4 md:items-start">
+              <div className="flex flex-wrap items-center justify-center gap-6 md:gap-8">
+                {BRANDS.map((brand) => (
+                  <Image
+                    key={brand.alt}
+                    src={brand.src}
+                    alt={brand.alt}
+                    width={80}
+                    height={48}
+                    className="h-9 w-auto object-contain opacity-70 invert"
+                  />
+                ))}
+              </div>
+              <p className="max-w-md text-balance text-center text-sm text-white/60 md:text-left">
+                Your trip is arranged through IATA-accredited, ATOL-licensed and
+                ABTA-member suppliers.
+              </p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-2">
               {CARDS.map((card) => (
